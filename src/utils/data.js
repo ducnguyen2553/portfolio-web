@@ -164,7 +164,7 @@ export const SKILLS = [
 
 
 export const ABOUT_ME = {
-    content: "I'm a passionate Frontend Developer with a strong foundation in building modern, responsive, and user-friendly web applications. I enjoy turning complex problems into simple, elegant solutions through clean code and thoughtful design. With experience in React, Node.js, and modern web technologies, my focus is on creating seamless user experiences while constantly learning and improving my skills.",
+    content: "I'm a passionate Frontend Developer with a strong foundation in building modern, responsive, and user-friendly web applications. I enjoy turning complex problems into simple, elegant solutions through clean code and thoughtful design. With experience in React, Node.js, and modern web technologies, my focus is on creating seamless user experiences while constantly learning and improving my skills. ",
     socialLinks: [
         { id: "01", label: "Facebook", icon: FaFacebook, link: "#" },
         { id: "02", label: "Instagram", icon: FaInstagram, link: "#" },
@@ -172,9 +172,9 @@ export const ABOUT_ME = {
         { id: "04", label: "LinkedIn", icon: FaLinkedin, link: "#" },
         { id: "05", label: "Dribbble", icon: FaDribbble, link: "#" },
     ],
-    email: "alex.doe@timetoprogram.com",
-    phone: "+1 (123) 456-7890",
-    website: "https://timetoprogram.com",
+    email: "ducnguyen2553@gmaoil.com",
+    phone: "+84 0867572206",
+    website: "https://portfolio.com",
 };
 
 

@@ -18,6 +18,19 @@ const AboutMe = () => {
             </h4>
             <p className="text-sm text-justify leading whitespace-pre-line mt-4">
               {ABOUT_ME.content}
+              <hr />
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore est nobis perferendis ratione molestias illo
+              accusantium non quis dolore vitae? A vel facere sapiente ratione vitae! Vitae sapiente qui quod suscipit aliquam
+              eveniet consectetur beatae accusamus molestias odio dolores voluptatum voluptate consequuntur quisquam, vel magni
+              velit modi aspernatur error odit aperiam sit. Minus omnis commodi, eveniet obcaecati neque quibusdam nesciunt
+              reprehenderit cupiditate id magnam optio totam expedita laboriosam soluta facilis distinctio impedit voluptates
+              exercitationem earum illum itaque. Veniam recusandae officia commodi, nulla soluta quos, eum excepturi ea molestiae
+              ipsa accusamus reprehenderit possimus distinctio, mollitia vel earum dolorem dolores culpa impedit!
+              <br />
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore est nobis perferendis ratione molestias illo
+               beatae accusamus molestias odio dolores voluptatum voluptate consequuntur quisquam, vel magni
+              velit modi aspernatur error odit aperiam sit. Minus omnis commodi, eveniet obcaecati neque quibusdam nesciunt
+              reprehenderit cupiditate ipsa accusamus reprehenderit possimus distinctio, mollitia vel earum dolorem dolores culpa impedit!
             </p>
 
             <div className="flex gap-4 mt-6">
